@@ -1,0 +1,291 @@
+[
+    {
+        "id": 1,
+        "titulo": "Coffee Rush Grab & Go",
+        "descripcion": "Coffee Rush: Grab & Go es un giro rápido y amigable con los viajes en el éxito de café Rush, manteniendo la misma tensión que llena el pedido, pero la desnuda para un juego rápido y portátil. Los jugadores corren en tiempo real para obtener cartas de ingredientes de un stock compartido, completar los pedidos de bebidas antes de los rivales y mantener contentos a los clientes.",
+        "imagen": "assets/img/coffee-rush-grab-go-mxcizuq3-portada.jpg",
+        "capturas": [
+            "assets/img/coffee-rush-grab-go-mxbf5l0s-captura-1.png",
+            "assets/img/coffee-rush-grab-go-mxbf5l0s-captura-2.png"
+        ],
+        "pdf": "https://direct-link.net/8133671/JgqW1eFC5Yen",
+        "categoria": "Cartas",
+        "generos": [
+            "Tiempo real",
+            "Familiar"
+        ],
+        "extensiones": [],
+        "recomendado": true
+    },
+    {
+        "id": 2,
+        "titulo": "La tripulación: misión mar profundo",
+        "descripcion": "En el juego de cartas The Crew: Mission Deep Sea, tú y los demás jugadores trabajáis juntos para buscar el continente perdido de Mu. Esta nueva aventura lleva a tu tripulación a las profundidades del abismo en busca de la legendaria tierra hundida. Lo lejos que llegues depende enteramente de qué tan bien trabajen juntos como equipo. Carta a carta, truco a truco, tu grupo de búsqueda descubrirá los desafíos que le esperan y forjará un camino hacia Mu.",
+        "imagen": "assets/img/la-tripulacion-mision-mar-profundo-mxciyx4a-portada.jpg",
+        "capturas": [
+            "assets/img/la-tripulacion-mision-mar-profundo-mxbf6vox-captura-1.png",
+            "assets/img/la-tripulacion-mision-mar-profundo-mxbf6vox-captura-2.png"
+        ],
+        "pdf": "https://direct-link.net/8133671/GUKkarpe0tz8",
+        "categoria": "Cartas",
+        "generos": [
+            "Aventura",
+            "Deducción"
+        ],
+        "extensiones": [],
+        "recomendado": false
+    },
+    {
+        "id": 3,
+        "titulo": "Virus! - base",
+        "descripcion": "¡Los brotes de virus experimentales se han escapado del laboratorio y sólo tú puedes detenerlos! Enfréntate a la pandemia y compite para ser el primero en erradicar el virus aislando un cuerpo sano. Éticos o no, todos los medios a tu alcance son válidos para alcanzar la victoria. Usa tu ingenio para boicotear los esfuerzos de tus rivales y ganar.",
+        "imagen": "assets/img/virus-base-mxcixky8-portada.jpg",
+        "capturas": [
+            "assets/img/virus-base-mxbf8bpy-captura-1.png",
+            "assets/img/virus-base-mxbf8bpy-captura-2.png"
+        ],
+        "pdf": "https://link-center.net/8133671/q841Ze2cYLXl",
+        "categoria": "Cartas",
+        "generos": [
+            "Medicina",
+            "Tiempo real"
+        ],
+        "extensiones": [],
+        "recomendado": true
+    },
+    {
+        "id": 4,
+        "titulo": "Here to slay",
+        "descripcion": "Here to Slay es un juego competitivo de cartas de estrategia y fantasía de rol que consiste en reunir un grupo de héroes y matar monstruos (y a veces también sabotear a tus amigos) de los creadores de Unstable Unicorns.",
+        "imagen": "assets/img/here-to-slay-mxcj10ct-portada.jpg",
+        "capturas": [
+            "assets/img/here-to-slay-mxbfak1t-captura-1.png",
+            "assets/img/here-to-slay-mxbfak1t-captura-2.png"
+        ],
+        "pdf": "https://link-target.net/8133671/EsnMziTNSvUz",
+        "categoria": "Cartas",
+        "generos": [
+            "Animales",
+            "Dados"
+        ],
+        "extensiones": [],
+        "recomendado": false
+    },
+    {
+        "id": 5,
+        "titulo": "La polilla tramposa",
+        "descripcion": "¿Está prohibido hacer trampa? No en este travieso juego de cartas; de hecho, probablemente tendrás que hacer trampa para ganar.",
+        "imagen": "assets/img/la-polilla-tramposa-mxcj2wvr-portada.jpg",
+        "capturas": [
+            "assets/img/la-polilla-tramposa-mxbfequ1-captura-1.png",
+            "assets/img/la-polilla-tramposa-mxbfequ1-captura-2.png"
+        ],
+        "pdf": "https://direct-link.net/8133671/B4qYjiAdXjpe",
+        "categoria": "Cartas",
+        "generos": [
+            "Accion",
+            "Tiempo real",
+            "Velocidad"
+        ],
+        "extensiones": [],
+        "recomendado": true
+    },
+    {
+        "id": 6,
+        "titulo": "Virus! evolution",
+        "descripcion": "Virus! 2 Evolution is an expansion for the card game Virus that adds new content to the game based on new viruses and action cards.",
+        "imagen": "assets/img/virus-evolution-mxciydm6-portada.jpg",
+        "capturas": [
+            "assets/img/virus-evolution-mxbgcwkg-captura-1.png",
+            "assets/img/virus-evolution-mxbgcwkg-captura-2.png"
+        ],
+        "pdf": "https://link-center.net/8133671/2gd0scUUmrEo",
+        "categoria": "Cartas",
+        "generos": [
+            "Medicina",
+            "extension"
+        ],
+        "extensiones": [
+            {
+                "nombre": "Juego base",
+                "url": "http://localhost:3000/pages/juego.html?id=3"
+            }
+        ],
+        "recomendado": false
+    },
+    {
+        "id": 7,
+        "titulo": "Gurarro pig",
+        "descripcion": "¡Porque están limpios! A los cerdos no les gusta nada estar limpios y harán todo lo posible por ensuciarse en el barro.",
+        "imagen": "assets/img/gurarro-pig-mxcj3sji-portada.jpg",
+        "capturas": [
+            "assets/img/gurarro-pig-mxc781i9-captura-1.png",
+            "assets/img/gurarro-pig-mxc781i9-captura-2.png"
+        ],
+        "pdf": "https://link-center.net/8133671/zzMHIFq1BsdJ",
+        "categoria": "Cartas",
+        "generos": [
+            "Tiempo real",
+            "Familiar"
+        ],
+        "extensiones": [],
+        "recomendado": true
+    },
+    {
+        "id": 8,
+        "titulo": "Shusi go!",
+        "descripcion": "Sushi Go! es un divertido y rápido juego de cartas en el que los jugadores tratan de armar el menú perfecto de su comida favorita.",
+        "imagen": "assets/img/shusi-go-mxcj6d28-portada.jpg",
+        "capturas": [
+            "assets/img/shusi-go-mxc78ypw-captura-1.png",
+            "assets/img/shusi-go-mxc78ypw-captura-2.png"
+        ],
+        "pdf": "https://link-hub.net/8133671/G98RNSN9mKbL",
+        "categoria": "Cartas",
+        "generos": [
+            "Tiempo real",
+            "Familiar"
+        ],
+        "extensiones": [],
+        "recomendado": true
+    },
+    {
+        "id": 9,
+        "titulo": "Virus hallowen!",
+        "descripcion": "Virus! Halloween es la expansión del contagioso juego de cartas Virus! Incluye nuevas cartas monstruosamente divertidas para añadir a tu baraja base.",
+        "imagen": "assets/img/virus-hallowen-mxcj9nlh-portada.jpg",
+        "capturas": [
+            "assets/img/virus-hallowen-mxc7az9v-captura-1.png",
+            "assets/img/virus-hallowen-mxc7az9v-captura-2.png"
+        ],
+        "pdf": "https://direct-link.net/8133671/EsPKTVdNwu2P",
+        "categoria": "Componentes",
+        "generos": [
+            "Aventura",
+            "Medicina"
+        ],
+        "extensiones": [],
+        "recomendado": true
+    },
+    {
+        "id": 10,
+        "titulo": "Poquer de bichos",
+        "descripcion": "En este divertido juego de faroleo los jugadores intentan endosarse mutuamente tantas cartas como les sea posible.",
+        "imagen": "assets/img/poquer-de-bichos-mxcjad2a-portada.jpg",
+        "capturas": [
+            "assets/img/poquer-de-bichos-mxc7dcjx-captura-1.png",
+            "assets/img/poquer-de-bichos-mxc7dcjx-captura-2.png"
+        ],
+        "pdf": "https://direct-link.net/8133671/D1SRzPy4vtDJ",
+        "categoria": "Cartas",
+        "generos": [
+            "Aventura",
+            "Deducción"
+        ],
+        "extensiones": [],
+        "recomendado": true
+    },
+    {
+        "id": 11,
+        "titulo": "Happy little dinosaurs",
+        "descripcion": "Happy Little Dinosaurs es un juego de cartas en donde, como buen dinosaurio que eres, te vas a pasar el tiempo evitando meteoritos.",
+        "imagen": "assets/img/happy-little-dinosaurs-mxcjbxkq-portada.jpg",
+        "capturas": [
+            "assets/img/happy-little-dinosaurs-mxc7h2bw-captura-1.png",
+            "assets/img/happy-little-dinosaurs-mxc7h2bw-captura-2.png"
+        ],
+        "pdf": "https://direct-link.net/8133671/uwwfeLuCkG97",
+        "categoria": "Cartas",
+        "generos": [
+            "Tiempo real",
+            "Familiar"
+        ],
+        "extensiones": [],
+        "recomendado": false
+    },
+    {
+        "id": 12,
+        "titulo": "Llamagedon",
+        "descripcion": "Llamagedón es un juego de cartas para 2 a 5 jugadores que combina estrategia y urgencia, donde el objetivo es acumular la mayor cantidad de refugios.",
+        "imagen": "assets/img/llamagedon-mxcjd09e-portada.jpg",
+        "capturas": [
+            "assets/img/llamagedon-mxc7igpj-captura-1.png",
+            "assets/img/llamagedon-mxc7igpj-captura-2.png"
+        ],
+        "pdf": "https://linkvertise.com/8133671/h1eawqZqAiq1?o=sharing",
+        "categoria": "Cartas",
+        "generos": [
+            "Aventura",
+            "Deducción"
+        ],
+        "extensiones": [],
+        "recomendado": true
+    },
+    {
+        "id": 13,
+        "titulo": "Exploding kittens",
+        "descripcion": "Exploding Kittens es un juego rápido y divertido en el que tienes que asegurar tu supervivencia ante los temibles ¡gatos explosivos! Un juego de cartas en el que hasta cinco jugadores hacen todo lo posible por fastidiar a los rivales hasta conseguir que caigan eliminados, aguantando tanto tiempo como sea posible con la esperanza de que sean los rivales los que finalmente se encuentren con un gato explosivo.",
+        "imagen": "assets/img/exploding-kittens-mxciuunq-portada.jpg",
+        "capturas": [
+            "assets/img/exploding-kittens-mxcepiw0-captura-1.png",
+            "assets/img/exploding-kittens-mxcepiw0-captura-2.png"
+        ],
+        "pdf": "https://direct-link.net/8133671/p4MDLulKy23M?share_origin=8133671%2Fp4MDLulKy23M&utm_source=copy_url",
+        "categoria": "Cartas",
+        "generos": [
+            "Tiempo real",
+            "Familiar"
+        ],
+        "extensiones": [],
+        "recomendado": true
+    },
+    {
+        "id": 14,
+        "titulo": "Taco Gato Cabra Queso Pizza",
+        "descripcion": "Taco Gato Cabra Queso Pizza es un juego de cartas rápido de reflejos y memoria para 2 a 8 jugadores (recomendado desde los 8 años), con partidas de unos 10 minutos",
+        "imagen": "assets/img/taco-gato-cabra-queso-pizza-mxcittuo-portada.jpg",
+        "capturas": [
+            "assets/img/taco-gato-cabra-queso-pizza-mxcfz9r2-captura-1.png",
+            "assets/img/taco-gato-cabra-queso-pizza-mxcfz9r2-captura-2.png"
+        ],
+        "pdf": "https://direct-link.net/8133671/wXepd92OS0dw",
+        "categoria": "Cartas",
+        "generos": [
+            "Tiempo real",
+            "Familiar"
+        ],
+        "extensiones": [],
+        "recomendado": true
+    },
+    {
+        "id": 15,
+        "titulo": "Hombres lobos de castronegro",
+        "descripcion": "En Los Hombres Lobo de Castronegro (para 8 a 18 jugadores), cada carta asigna un rol secreto dividido entre los Hombres Lobo, los Aldeanos y personajes especiales o de expansiones",
+        "imagen": "assets/img/hombres-lobos-de-castronegro-mxcitlaf-portada.jpg",
+        "capturas": [
+            "assets/img/hombres-lobos-de-castronegro-mxcin4hy-captura-1.png"
+        ],
+        "pdf": "https://link-target.net/8133671/kwJ58zopzmfH",
+        "categoria": "Cartas",
+        "generos": [],
+        "extensiones": [],
+        "recomendado": false
+    },
+    {
+        "id": 16,
+        "titulo": "Fantasma blitz",
+        "descripcion": "El clásico juego infantil Fastasma Blitz cambia las cartas… ¡Por dados! De 2 a 8 jugadores compiten en un juego de rapidez y reflejos en que debemos ser el primero en tomar el objeto que nos indique el resultado de la tirada de dados. Un juego para los que piensan rápido y adoran lanzar dados. ¡La suerte está echada!",
+        "imagen": "assets/img/fantasma-blitz-mxcjjlpm-portada.jpg",
+        "capturas": [
+            "assets/img/fantasma-blitz-mxcjjlpm-captura-1.png"
+        ],
+        "pdf": "https://link-target.net/8133671/rFKgRY9NM8vF",
+        "categoria": "Cartas",
+        "generos": [
+            "Tiempo real",
+            "Familiar"
+        ],
+        "extensiones": [],
+        "recomendado": true
+    }
+]

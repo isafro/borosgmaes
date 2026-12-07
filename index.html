@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BorosGamesPDF</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header>
+    <div class="logo">🎲 <span>BorosGamesPDF</span></div>
+
+    <nav>
+        <a href="index.html" class="activo">Inicio</a>
+        <a href="instrucciones.html">Instrucciones</a>
+        <a href="recomendaciones.html">Recomendaciones</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Tu biblioteca de PDFs de juegos de mesa</h1>
+    <p>Descarga cartas, reglamentos y componentes creados por la comunidad.</p>
+</section>
+
+<main>
+    <input type="text" id="buscador" placeholder="🔍 Buscar por nombre, categoría o género...">
+
+    <section id="juegos"></section>
+</main>
+
+<div class="nota-nube" id="nota-nube">
+    <button type="button" id="cerrar-nota" aria-label="Cerrar">×</button>
+    💭 ¡No olvides leer las <a href="instrucciones.html">instrucciones</a> antes de descargar!
+</div>
+
+<script src="assets/js/comun.js"></script>
+<script src="assets/js/app.js"></script>
+
+</body>
+</html>
